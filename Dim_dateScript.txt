@@ -1,0 +1,133 @@
+WITH Dates AS
+(
+    SELECT CAST('19500101' AS DATE) AS DateJour
+
+    UNION ALL
+
+    SELECT DATEADD(DAY, 1, DateJour)
+    FROM Dates
+    WHERE DateJour < CAST('20501231' AS DATE)
+)
+SELECT
+
+    CONVERT(INT, CONVERT(CHAR(8), DateJour, 112)) AS Date_PK,
+
+    CONVERT(VARCHAR(10), DateJour, 103) AS [Date],   -- format JJ/MM/AAAA
+
+    CAST(
+        CONCAT(
+            DAY(DateJour), N' - ',
+            CASE MONTH(DateJour)
+                WHEN 1 THEN N'janvier'
+                WHEN 2 THEN N'février'
+                WHEN 3 THEN N'mars'
+                WHEN 4 THEN N'avril'
+                WHEN 5 THEN N'mai'
+                WHEN 6 THEN N'juin'
+                WHEN 7 THEN N'juillet'
+                WHEN 8 THEN N'août'
+                WHEN 9 THEN N'septembre'
+                WHEN 10 THEN N'octobre'
+                WHEN 11 THEN N'novembre'
+                WHEN 12 THEN N'décembre'
+            END,
+            N' - ',
+            YEAR(DateJour)
+        ) AS NVARCHAR(76)
+    ) AS Jour_Moi_Annee,
+
+    YEAR(DateJour) AS Annee,
+
+    CAST(
+        CONCAT(
+            YEAR(DateJour), N' Semestre ',
+            CASE WHEN MONTH(DateJour) <= 6 THEN 1 ELSE 2 END
+        ) AS NVARCHAR(25)
+    ) AS ID_Semestre,
+
+    CONCAT(
+        N'Semestre ',
+        CASE WHEN MONTH(DateJour) <= 6 THEN 1 ELSE 2 END
+    ) AS Semestre,
+
+    CAST(
+        CONCAT(
+            YEAR(DateJour), N' Trimestre ',
+            DATEPART(QUARTER, DateJour)
+        ) AS NVARCHAR(26)
+    ) AS ID_Trimestre,
+
+    CONCAT(
+        N'Trimestre ',
+        DATEPART(QUARTER, DateJour)
+    ) AS Trimestre,
+
+    YEAR(DateJour) * 100 + MONTH(DateJour) AS ID_Mois,
+    MONTH(DateJour) AS Mois,
+
+    CASE MONTH(DateJour)
+        WHEN 1 THEN N'janvier'
+        WHEN 2 THEN N'février'
+        WHEN 3 THEN N'mars'
+        WHEN 4 THEN N'avril'
+        WHEN 5 THEN N'mai'
+        WHEN 6 THEN N'juin'
+        WHEN 7 THEN N'juillet'
+        WHEN 8 THEN N'août'
+        WHEN 9 THEN N'septembre'
+        WHEN 10 THEN N'octobre'
+        WHEN 11 THEN N'novembre'
+        WHEN 12 THEN N'décembre'
+    END AS Lib_Mois,
+
+    DAY(DateJour) AS Jour,
+
+    ((DATEDIFF(DAY, '19000101', DateJour) % 7) + 1) AS Id_Lib_Jour,
+
+    CASE ((DATEDIFF(DAY, '19000101', DateJour) % 7) + 1)
+        WHEN 1 THEN N'lundi'
+        WHEN 2 THEN N'mardi'
+        WHEN 3 THEN N'mercredi'
+        WHEN 4 THEN N'jeudi'
+        WHEN 5 THEN N'vendredi'
+        WHEN 6 THEN N'samedi'
+        WHEN 7 THEN N'dimanche'
+    END AS Lib_Jour,
+
+    DATEPART(ISO_WEEK, DateJour) AS Semaine,
+
+    DATEPART(DAYOFYEAR, DateJour) AS JourDeAnnee,
+
+    CAST(
+        CONCAT(
+            CASE ((DATEDIFF(DAY, '19000101', DateJour) % 7) + 1)
+                WHEN 1 THEN N'lundi'
+                WHEN 2 THEN N'mardi'
+                WHEN 3 THEN N'mercredi'
+                WHEN 4 THEN N'jeudi'
+                WHEN 5 THEN N'vendredi'
+                WHEN 6 THEN N'samedi'
+                WHEN 7 THEN N'dimanche'
+            END,
+            N' - ',
+            DAY(DateJour),
+            N' - ',
+            CASE MONTH(DateJour)
+                WHEN 1 THEN N'janvier'
+                WHEN 2 THEN N'février'
+                WHEN 3 THEN N'mars'
+                WHEN 4 THEN N'avril'
+                WHEN 5 THEN N'mai'
+                WHEN 6 THEN N'juin'
+                WHEN 7 THEN N'juillet'
+                WHEN 8 THEN N'août'
+                WHEN 9 THEN N'septembre'
+                WHEN 10 THEN N'octobre'
+                WHEN 11 THEN N'novembre'
+                WHEN 12 THEN N'décembre'
+            END
+        ) AS NVARCHAR(56)
+    ) AS Jour_mois_lettre
+
+FROM Dates
+OPTION (MAXRECURSION 0);

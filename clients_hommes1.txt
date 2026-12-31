@@ -1,0 +1,13 @@
+CodeClient,NomClient,Pays,Region,Ville
+C11,Bruno Boutin,France,Provence-Alpes-Côte d'Azur,Marseille
+C12,Djeferson Brasseur,Spain,Catalonia,Barcelona
+C13,Adrien Charpentier,France,Provence-Alpes-Côte d'Azur,Marseille
+C14,Jean-Claude Beaufils,France,Provence-Alpes-Côte d'Azur,Nice
+C15,Frédéric Cerfbeer,France,Provence-Alpes-Côte d'Azur,Nice
+C16,Thibaud Dutertre,France,Île-de-France,Paris
+C17,Michel Mallette,Spain,Catalonia,Barcelona
+C18,Thibault Robillard,France,Île-de-France,Paris
+C19,Jean-Charles Dufour,France,Provence-Alpes-Côte d'Azur,Nice
+C20,Maximilien Beaugendre,France,Île-de-France,Paris
+C21,Bastien Auguste,Spain,Catalonia,Barcelona
+C22,Arthur Duchamp,France,Île-de-France,Paris

@@ -1,0 +1,28 @@
+CodeClient,NomClient,Pays,Region,Ville
+C23,Viviane Subercaseaux,France,Île-de-France,Paris
+C24,Aliénor Azaïs,France,Auvergne-Rhône-Alpes,Lyon
+C25,Louise Allaire,Allemagne,Haute-Bavière,Munich
+C26,Andrée Doisneau,France,Provence-Alpes-Côte d'Azur,Marseille
+C27,Roberte Azéma,France,Provence-Alpes-Côte d'Azur,Nice
+C28,Juliette Devereaux,France,Provence-Alpes-Côte d'Azur,Marseille
+C29,Claudie Fétique,Spain,Catalonia,Barcelona
+C30,Germaine Bourque,France,Provence-Alpes-Côte d'Azur,Nice
+C31,Patricia Renou,Allemagne,Haute-Bavière,Munich
+C32,Marie-Pierre Maret,France,Île-de-France,Paris
+C33,Anna Bourbeau,France,Provence-Alpes-Côte d'Azur,Marseille
+C34,Catherine Beaufils,Allemagne,Haute-Bavière,Munich
+C35,Marie-France Beaumont,France,Provence-Alpes-Côte d'Azur,Marseille
+C36,Danielle Jaccoud,France,Provence-Alpes-Côte d'Azur,Nice
+C37,Géraldine Pascal,France,Provence-Alpes-Côte d'Azur,Nice
+C38,Clémence Verninac,France,Île-de-France,Paris
+C39,Mélodie Auclair,Allemagne,Haute-Bavière,Munich
+C40,Laetitia Asselineau,France,Île-de-France,Paris
+C41,Elodie Delannoy,France,Provence-Alpes-Côte d'Azur,Nice
+C42,Marianne Brasseur,France,Île-de-France,Paris
+C43,Élisa Lozé,Allemagne,Haute-Bavière,Munich
+C44,Sarah Laflèche,France,Île-de-France,Paris
+C1,Aaron Carbonneau,France,Île-de-France,Paris
+C2,Leila Quint,France,Auvergne-Rhône-Alpes,Lyon
+C3,Sara De Villiers,Spain,Catalonia,Barcelona
+C4,Agnès Maret,France,Provence-Alpes-Côte d'Azur,Marseille
+C5,Ameline Verninac,France,Provence-Alpes-Côte d'Azur,Nice

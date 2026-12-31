@@ -1,0 +1,40 @@
+ Microsoft SQL Server SA_Ventes-Full Database BackupDESKTOP-51KVBAT\PC-DORRA SPAD j@C:DESKTOP-51KVBAT SPAD SA_VentesDESKTOP-51KVBATSFGI PRIMARYSFIN KSA_VentesC:\Program Files (x86)\Microsoft SQL Server\MSSQL11.MSSQLSERVER\MSSQL\DATA\SA_Ventes.mdfSFIN
+ KSA_Ventes_logC:\Program Files (x86)\Microsoft SQL Server\MSSQL11.MSSQLSERVER\MSSQL\DATA\SA_Ventes_log.ldfSPAD
+ Whttp://www.w3.org/2001/XMLSchema0 1anySimpleType0
+ 'duration0 'dateTime0
+ +gYearMonth0 )gMonthDay0 )hexBinary0 /base64Binary0 'NOTATION0 7normalizedString0 'language0 ;nonPositiveInteger0
+ 5negativeInteger0
+ ;nonNegativeInteger0 /unsignedLong0 -unsignedInt0 1unsignedShort0 /unsignedByte0 5positiveInteger0 'ENTITIES0 'NMTOKENS0 http://schemas.microsoft.com/sqlserver/2004/sqltypes0 _http://www.w3.org/XML/1998/namespace0 /xmlSpaceEnum0 1sqlDbTypeEnum0 AsqlCompareOptionsEnum0 AsqlCompareOptionsList0 'nvarchar0 )varbinary0 )timestamp0 7timestampNumeric0 'smallint0 'datetime0 1smalldatetime0 +smallmoney0 7uniqueidentifier0 'dbobject0
+ )sqlDbType0 -clrTypeName0 )maxLength0 'localeId0 9sqlCompareOptions0 =sqlCollationVersion0 )sqlSortId0 )precision0 =xmlSchemaCollection0 /sqlTypeAlias0 )datetime20 3datetimeoffset0 microsoft.sqlserver.types, version=0.0.0.0, culture=neutral, publickeytoken=89845dcd8080cc91, processorarchitecture=msil0 microsoft.sqlserver.types, version=11.0.0.0, culture=neutral, publickeytoken=89845dcd8080cc91, processorarchitecture=msil0 -hierarchyid0 1base64Encoded0 EsupplementaryCharacters Nsysrowsetrefs Fsysowners
+ Fsysftinds Fsysxprops
+ SA_Ventes                                                                                                                                                                                                                                              
+ Ivalidation0-X
+ Onext_fragment0-X
+ Ofragment_size0-X Sfragment_bitmap0-X [binary_message_body0- Epriority0- Oqueuing_order0- Qjqueuing_order _conversation_group_id0- [conversation_handle0- cmessage_sequence_number0- Imessage_id0-
+ Smessage_type_id0-
+ Iservice_id0-
+ [service_contract_id0- Ivalidation0-
+ Onext_fragment0-
+ Ofragment_size0- Sfragment_bitmap0- [binary_message_body0-<8 Astatus0-<8 Epriority0-<8 Oqueuing_order0-<8 Qjqueuing_order _conversation_group_id0-<8 [conversation_handle0-<8 cmessage_sequence_number0-<8 Imessage_id0-<8
+ Smessage_type_id0-<8
+ Iservice_id0-<8
+ [service_contract_id0-<8 Ivalidation0-<8
+ Onext_fragment0-<8
+ Ofragment_size0-<8 Sfragment_bitmap0-<8 [binary_message_body0-u\
+ Moplsn_fseqno0-u\
+ Ooplsn_bOffset0-u\
+ Moplsn_slotid0-u\
+ Cfile_id0-u\ Krowset_guid0-u\ Kcolumn_guid0-u\ _filestream_value_name0-u\ etransaction_sequence_num0-u\ Gcommit_ts0- Cxdes_id0- Icommit_lbn0- Icommit_csn0- Kcommit_time0-
+ Edbfragid0-X ]message_enqueue_time0- ]message_enqueue_time0-<8 ]message_enqueue_time0-u\
+ Etable_id0-
+ Moplsn_fseqno0-
+ Ooplsn_bOffset0-
+ Moplsn_slotid0- Gitem_guid
+ AFFNIFP S TFV X 
+ AFFNIFP S TFV X 
+ ^psysserefs clust
+ 3db_accessadmin0 9db_backupoperator0 1db_datareader0 1db_datawriter0 -db_ddladmin0 9db_denydatareader0 9db_denydatawriter0 'db_owner0 7db_securityadmin0 ;INFORMATION_SCHEMA0
+ db_accessadmindatareaderwriterenydatareaderownerguestpublicsys cessadmin0 9db_backupoperator0 1db_datareader0 1db_datawriter0 -db_ddladmin0 9db_denydatareader0 9db_denydatawriter0 'db_owner0 7db_securityadmin0 ;INFORMATION_SCHEMA0
+ db_accessadmindatareaderwriterenydatareaderownerguestpublicsys
+ 3db_accessadmin0 9db_backupoperator0 1db_datareader0 1db_datawriter0 -db_ddladmin0 9db_denydatareader0 9db_denydatawriter0 'db_owner0 7db_securityadmin0 ;INFORMATION_SCHEMA0
+ db_accessadmindatareaderwriterenydatareaderownerguestpublicsys

@@ -1,0 +1,16 @@
+Code_Borne	Code_Site	Marque	Modele	Puissance_kW	Type_Connecteur	Mode	Statut
+BRN001	ST001	Schneider	Model_01	22	CCS	DC	En Panne
+BRN002	ST002	Siemens	Model_02	33	CHAdeMO	AC	Maintenance
+BRN003	ST003	Huawei	Model_03	44	Type2	DC	Active
+BRN004	ST004	ABB	Model_04	55	CCS	AC	En Panne
+BRN005	ST005	Schneider	Model_05	11	CHAdeMO	DC	Maintenance
+BRN006	ST006	Siemens	Model_06	22	Type2	AC	Active
+BRN007	ST007	Huawei	Model_07	33	CCS	DC	En Panne
+BRN008	ST008	ABB	Model_08	44	CHAdeMO	AC	Maintenance
+BRN009	ST009	Schneider	Model_09	55	Type2	DC	Active
+BRN010	ST010	Siemens	Model_10	11	CCS	AC	En Panne
+BRN011	ST011	Huawei	Model_11	22	CHAdeMO	DC	Maintenance
+BRN012	ST012	ABB	Model_12	33	Type2	AC	Active
+BRN013	ST013	Schneider	Model_13	44	CCS	DC	En Panne
+BRN014	ST014	Siemens	Model_14	55	CHAdeMO	AC	Maintenance
+BRN015	ST015	Huawei	Model_15	11	Type2	DC	Active

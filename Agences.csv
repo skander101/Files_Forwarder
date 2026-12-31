@@ -1,0 +1,16 @@
+Code_Agence	Nom_Agence	Type_Agence	Adresse	Ville	Gouvernorat	Code_Zone
+AG001	Agence_01	Point Service	Avenue Principale 1	Tunis	Tunis	Z-TUN-01
+AG002	Agence_02	Siège	Avenue Principale 2	Ariana	Ariana	Z-ARI-01
+AG003	Agence_03	Partenaire	Avenue Principale 3	Ben Arous	Ben Arous	Z-BEN-01
+AG004	Agence_04	Showroom	Avenue Principale 4	Sfax	Sfax	Z-SFX-01
+AG005	Agence_05	Point Service	Avenue Principale 5	Sousse	Sousse	Z-SOU-01
+AG006	Agence_06	Siège	Avenue Principale 6	Nabeul	Nabeul	Z-NAB-01
+AG007	Agence_07	Partenaire	Avenue Principale 7	Bizerte	Bizerte	Z-BIZ-01
+AG008	Agence_08	Showroom	Avenue Principale 8	Monastir	Monastir	Z-MON-01
+AG009	Agence_09	Point Service	Avenue Principale 9	Gabes	Gabes	Z-GAB-01
+AG010	Agence_10	Siège	Avenue Principale 10	Kairouan	Kairouan	Z-KAI-01
+AG011	Agence_11	Partenaire	Avenue Principale 11	Tunis	Tunis	Z-TUN-01
+AG012	Agence_12	Showroom	Avenue Principale 12	Ariana	Ariana	Z-ARI-01
+AG013	Agence_13	Point Service	Avenue Principale 13	Ben Arous	Ben Arous	Z-BEN-01
+AG014	Agence_14	Siège	Avenue Principale 14	Sfax	Sfax	Z-SFX-01
+AG015	Agence_15	Partenaire	Avenue Principale 15	Sousse	Sousse	Z-SOU-01

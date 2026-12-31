@@ -1,0 +1,16 @@
+Code_Client;Nom;Prenom;Segment;Telephone;Email;Ville;Gouvernorat
+CLT001;Client01;Prenom01;PART;2162000001;client01@mail.com;Gabes;Gabes
+CLT002;Client02;Prenom02;PRO;2162000002;client02@entreprise.com;Nabeul;Nabeul
+CLT003;Client03;Prenom03;PART;2162000003;client03@mail.com;Nabeul;Nabeul
+CLT004;Client04;Prenom04;;2162000004;client04@entreprise.com;Gabes;Gabes
+CLT005;Client05;Prenom05;PART;2162000005;client05@mail.com;Sousse;Sousse
+CLT006;Client06;Prenom06;PRO;2162000006;client06@entreprise.com;Nabeul;Nabeul
+CLT007;Client07;Prenom07;PART;2162000007;client07@mail.com;Bizerte;Bizerte
+CLT008;Client08;Prenom08;;2162000008;client08@mail.com;Monastir;Monastir
+CLT009;Client09;Prenom09;PART;2162000009;client09@mail.com;Gabes;Gabes
+CLT010;Client10;Prenom10;PRO;2162000010;client10@entreprise.com;Gabes;Gabes
+CLT011;Client11;Prenom11;PART;2162000011;client11@mail.com;Nabeul;Nabeul
+CLT012;Client12;Prenom12;;2162000012;client12@entreprise.com;Nabeul;Nabeul
+CLT013;Client13;Prenom13;PART;2162000013;client13@mail.com;Nabeul;Nabeul
+CLT014;Client14;Prenom14;PRO;2162000014;client14@entreprise.com;Sfax;Gabes
+CLT015;Client15;Prenom15;PART;2162000015;client15@mail.com;Sousse;Sousse

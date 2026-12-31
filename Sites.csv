@@ -1,0 +1,16 @@
+Code_Site;Nom_Site;Type_Site;Adresse;Ville;Gouvernorat;Code_Region
+ST001;Site_01;Parking;Rue du Site 1;Nabeul;Nabeul;R02
+ST002;Site_02;Mall;Rue du Site 2;Bizerte;Bizerte;R03
+ST003;Site_03;Station-Service;Rue du Site 3;Monastir;Monastir;R04
+ST004;Site_04;Entreprise;Rue du Site 4;Gabes;Gabes;R05
+ST005;Site_05;Parking;Rue du Site 5;Sousse;Sousse;R01
+ST006;Site_06;Mall;Rue du Site 6;Nabeul;Nabeul;R02
+ST007;Site_07;Station-Service;Rue du Site 7;Bizerte;Bizerte;R03
+ST008;Site_08;Entreprise;Rue du Site 8;Monastir;Monastir;R04
+ST009;Site_09;Parking;Rue du Site 9;Gabes;Gabes;R05
+ST010;Site_10;Mall;Rue du Site 10;Sousse;Sousse;R01
+ST011;Site_11;Station-Service;Rue du Site 11;Nabeul;Nabeul;R02
+ST012;Site_12;Entreprise;Rue du Site 12;Bizerte;Bizerte;R03
+ST013;Site_13;Parking;Rue du Site 13;Monastir;Monastir;R04
+ST014;Site_14;Mall;Rue du Site 14;Gabes;Gabes;R05
+ST015;Site_15;Station-Service;Rue du Site 15;Sousse;Sousse;R01
